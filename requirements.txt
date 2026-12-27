@@ -1,0 +1,20 @@
+# Core data / ML
+numpy
+pandas
+scikit-learn
+xgboost
+
+# Experiment tracking (model_tracking/model_experiment_tracking.ipynb)
+mlflow
+matplotlib
+psutil
+
+# Streamlit apps
+streamlit
+
+# Market data (streamlit_apps/finance_app.py, notebooks/finance_example.ipynb)
+yfinance
+
+# Notebook kernel
+ipykernel
+flask
